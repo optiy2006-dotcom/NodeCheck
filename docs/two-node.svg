@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 346" width="980" height="484" color="#e2ebff" font-family="Arial, sans-serif" role="group" aria-label="Two-node circuit schematic">
+      <defs><pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#33415d"/></pattern></defs><rect width="700" height="346" rx="14" fill="#16223a"/><rect width="700" height="346" rx="14" fill="url(#dots)"/><g fill="none" stroke="currentColor" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M84 280 H616 M350 280 v20 m-19 0 h38 m-32 8 h26 m-20 8 h14"/><circle cx="350" cy="280" r="4.8" stroke="none" fill="currentColor"/><path d="M84 88 V153 M84 215 V280"/><path d="M84 88 H136 M216 88 H268"/><path d="M268 88 V144 M268 224 V280"/><circle cx="268" cy="280" r="4.8" stroke="none" fill="currentColor"/><circle cx="268" cy="88" r="4.8" stroke="none" fill="currentColor"/><path d="M268 88 H318 M398 88 H448"/><path d="M448 88 V144 M448 224 V280"/><circle cx="448" cy="280" r="4.8" stroke="none" fill="currentColor"/><circle cx="448" cy="88" r="4.8" stroke="none" fill="currentColor"/><path d="M448 88 H616"/><path d="M616 88 V153 M616 215 V280"/><g>
+
+        <rect x="47" y="147" width="74" height="74" rx="10" stroke="none" fill="transparent"/><g transform="translate(84 184) rotate(0)">
+      <circle r="31"/>
+      <path d="M-6 -12 H6 M0 -18 V-6 M-6 13 H6" stroke-width="3"/></g><text x="127" y="181" font-weight="700" fill="#aab7d0" stroke="none" text-anchor="start" font-size="17">VS₁</text><text x="127" y="206" font-weight="700" fill="currentColor" stroke="none" text-anchor="start" font-size="20">12 V</text></g><g>
+
+        <rect x="127" y="34" width="98" height="106" rx="10" stroke="none" fill="transparent"/><g transform="translate(176 88) rotate(0)"><path d="M-40 0 L-35 -12 L-25 12 L-15 -12 L-5 12 L5 -12 L15 12 L25 -12 L35 12 L40 0"/></g><text x="176" y="57" font-weight="700" fill="#aab7d0" stroke="none" text-anchor="middle" font-size="17">R₁</text><text x="176" y="133" font-weight="700" fill="currentColor" stroke="none" text-anchor="middle" font-size="20">2 Ω</text></g><g>
+
+        <rect x="247" y="139" width="42" height="90" rx="10" stroke="none" fill="transparent"/><g transform="translate(268 184) rotate(90)"><path d="M-40 0 L-35 -12 L-25 12 L-15 -12 L-5 12 L5 -12 L15 12 L25 -12 L35 12 L40 0"/></g><text x="294" y="181" font-weight="700" fill="#aab7d0" stroke="none" text-anchor="start" font-size="17">R₂</text><text x="294" y="206" font-weight="700" fill="currentColor" stroke="none" text-anchor="start" font-size="20">8 Ω</text></g><g>
+
+        <rect x="309" y="34" width="98" height="106" rx="10" stroke="none" fill="transparent"/><g transform="translate(358 88) rotate(0)"><path d="M-40 0 L-35 -12 L-25 12 L-15 -12 L-5 12 L5 -12 L15 12 L25 -12 L35 12 L40 0"/></g><text x="358" y="57" font-weight="700" fill="#aab7d0" stroke="none" text-anchor="middle" font-size="17">R₃</text><text x="358" y="133" font-weight="700" fill="currentColor" stroke="none" text-anchor="middle" font-size="20">4 Ω</text></g><g>
+
+        <rect x="427" y="139" width="42" height="90" rx="10" stroke="none" fill="transparent"/><g transform="translate(448 184) rotate(90)"><path d="M-40 0 L-35 -12 L-25 12 L-15 -12 L-5 12 L5 -12 L15 12 L25 -12 L35 12 L40 0"/></g><text x="474" y="181" font-weight="700" fill="#aab7d0" stroke="none" text-anchor="start" font-size="17">R₄</text><text x="474" y="206" font-weight="700" fill="currentColor" stroke="none" text-anchor="start" font-size="20">2 Ω</text></g><g>
+
+        <rect x="579" y="147" width="74" height="74" rx="10" stroke="none" fill="transparent"/><g transform="translate(616 184) rotate(0)">
+      <circle r="31"/>
+      <path d="M0 16 V-14 M-8 -5 L0 -15 L8 -5" stroke-width="3.6"/></g><text x="571" y="181" font-weight="700" fill="#aab7d0" stroke="none" text-anchor="end" font-size="17">I₁</text><text x="571" y="206" font-weight="700" fill="currentColor" stroke="none" text-anchor="end" font-size="20">1 A</text></g><g class="point point-1" fill="#bca4ff" stroke="none">
+          <circle cx="268" cy="88" r="17" opacity=".16"/>
+          <circle cx="268" cy="88" r="9"/>
+          <text x="268" y="58" font-weight="700" fill="#bca4ff" stroke="none" text-anchor="middle" font-size="26">V₁</text></g><g class="point point-2" fill="#53e4cd" stroke="none">
+          <circle cx="448" cy="88" r="17" opacity=".16"/>
+          <circle cx="448" cy="88" r="9"/>
+          <text x="448" y="58" font-weight="700" fill="#53e4cd" stroke="none" text-anchor="middle" font-size="26">V₂</text></g>
+      </g></svg>
