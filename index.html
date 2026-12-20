@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6347eb">
+  <meta name="description" content="Practice DC nodal analysis with interactive circuits, equation feedback and step-by-step solutions.">
+  <title>NodeCheck · Nodal analysis</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./src/style.css">
+  <script defer src="./src/linear.js"></script>
+  <script defer src="./src/circuits.js"></script>
+  <script defer src="./src/drawing.js"></script>
+  <script defer src="./src/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      <a class="brand" href="#practice" aria-label="NodeCheck workspace"><img src="./assets/mark.svg" width="37" height="37" alt="">NodeCheck</a>
+      <nav aria-label="Practice">
+        <a id="work-tab" href="#practice" aria-current="page"><i data-icon="grid"></i>Workspace</a>
+        <a id="library-tab" href="#circuits"><i data-icon="layers"></i>Circuit library</a>
+      </nav>
+      <div class="utility">
+        <button id="guide" class="text-btn" aria-label="Quick guide"><i data-icon="book"></i><span>Quick guide</span></button>
+        <span class="divider"></span>
+        <button id="theme" class="icon-btn" aria-label="Switch theme" title="Switch theme"><i data-icon="moon"></i></button>
+      </div>
+    </div>
+  </header>
+  <noscript>Enable JavaScript in your browser to check circuit equations.</noscript>
+  <main class="wrap">
+    <section id="workspace" aria-label="Workspace">
+      <div class="intro">
+        <div>
+          <div class="title-line"><h1 id="title">Two-node circuit</h1><span class="level" id="level"></span></div>
+          <p id="brief">Write a KCL equation for each unknown node.</p>
+        </div>
+        <div class="tools">
+          <button class="btn" id="shuffle"><i data-icon="shuffle"></i>Randomize</button>
+          <button class="btn" id="edit"><i data-icon="sliders"></i>Edit values</button>
+        </div>
+      </div>
+      <div class="panels">
+        <div id="board-space">
+          <section class="board" id="board" aria-labelledby="board-heading">
+            <div class="board-top">
+              <h2 id="board-heading"><i data-icon="circuit"></i>Circuit diagram</h2>
+              <button class="icon-btn" id="expand" aria-label="Expand diagram" title="Expand diagram"><i data-icon="expand"></i></button>
+            </div>
+            <div id="viewport"><div id="diagram"></div></div>
+            <div class="board-bottom">
+              <label class="toggle"><input type="checkbox" role="switch" id="arrows"><span></span>Current arrows</label>
+              <div class="zoom" aria-label="Diagram zoom">
+                <button id="minus" aria-label="Zoom out"><i data-icon="minus"></i></button>
+                <button id="scale" aria-label="Reset zoom" title="Reset zoom">100%</button>
+                <button id="plus" aria-label="Zoom in"><i data-icon="plus"></i></button>
+              </div>
+            </div>
+          </section>
+        </div>
+        <section class="card checker" aria-labelledby="checker-heading">
+          <div class="card-head">
+            <h2 id="checker-heading">Your equations</h2>
+            <button id="clear" class="text-btn"><i data-icon="reset"></i>Clear</button>
+          </div>
+          <form id="equations" autocomplete="off" novalidate>
+            <div id="rows"></div>
+            <div id="keys" aria-label="Equation keypad" role="group"></div>
+            <button type="submit" class="btn primary" id="check"><i data-icon="checkcircle"></i>Check equations</button>
+          </form>
+          <div class="feedback" id="outcome" role="status" hidden></div>
+          <div class="card-bottom">
+            <button id="hint" class="text-btn"><i data-icon="bulb"></i>Get a hint</button>
+            <span class="divider"></span>
+            <button id="solution" class="text-btn"><i data-icon="steps"></i>View solution</button>
+          </div>
+        </section>
+      </div>
+      <div class="practice-row">
+        <div class="progress">
+          <div id="progress-bars" aria-hidden="true"></div>
+          <span id="done">0 of 6 solved</span>
+        </div>
+        <div class="cycle">
+          <button class="btn" id="previous" aria-label="Previous circuit"><i data-icon="previous"></i>Previous</button>
+          <button class="btn" id="next">Next circuit<i data-icon="next"></i></button>
+        </div>
+      </div>
+    </section>
+    <section id="library" aria-labelledby="library-title" hidden>
+      <div class="intro">
+        <div><h1 id="library-title">Circuit library</h1><p>Choose a circuit to practice DC nodal analysis.</p></div>
+        <span class="library-count"></span>
+      </div>
+      <div class="catalog"></div>
+    </section>
+  </main>
+  <dialog id="modal" aria-labelledby="dialog-title">
+    <div class="modal-head"><h2 id="dialog-title"></h2><button class="icon-btn" id="close" aria-label="Close"><i data-icon="close"></i></button></div>
+    <div id="content"></div>
+  </dialog>
+  <dialog id="large" aria-label="Expanded circuit diagram"></dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

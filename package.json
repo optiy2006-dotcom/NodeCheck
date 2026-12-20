@@ -1,0 +1,11 @@
+{
+  "name": "nodecheck",
+  "version": "0.1.0",
+  "description": "A local, interactive tutor for DC nodal analysis.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": { "node": ">=18" }
+}
